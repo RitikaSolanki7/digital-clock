@@ -1,0 +1,21 @@
+body {
+  display:grid;
+  justify-content: center;
+  align-items: center;
+  height: 100vh;
+  background: rgb(211, 204, 204);
+  color: rgb(95, 13, 91);
+  font-family: 'Courier New', monospace;
+}
+
+.clock {
+  background: #111;
+  padding: 40px;
+  border-radius: 15px;
+  box-shadow: 0 0 20px rgb(157, 0, 255);
+}
+
+h1 {
+  font-size: 60px;
+  letter-spacing: 3px;
+}
